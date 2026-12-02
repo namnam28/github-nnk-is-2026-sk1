@@ -90,7 +90,7 @@ while (again.ToLower() == "a")
     // Ošetření speciálních případů
     if (max == 0)
     {
-        Console.Write($"Binární zápis maxima ({max}): ");
+        Console.WriteLine($"Binární zápis maxima ({max}): 0");
     }
     else if (max < 0)
     {
@@ -119,6 +119,7 @@ while (again.ToLower() == "a")
             count++;
         }
 
+        Console.Write($"Binární zápis maxima ({max}): ");
         // Výpis zbytků v opačném pořadí (od posledního získaného zbytku k prvnímu)
         for (int i = count - 1; i >= 0; i--)
         {
