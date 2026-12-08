@@ -76,21 +76,41 @@ while (again.ToLower() == "a")
     Console.WriteLine("======================================");
 
 
-    int ammount = max;
-    ulong[] fib = new ulong[ammount];
+    // Výpočet a výpis Fibonacciho posloupnosti podle hodnoty maxima
+    int amount = max;
 
-
-    // první dva prvky jsou dané
-    fib[0] = 0;
-    fib[1] = 1;
-
-    for (int i = 2; i < ammount; i++)
+    if (amount <= 0)
     {
-        fib[i] = fib[i - 1] + fib[i - 2];
+        Console.WriteLine($"Maximum je {max}, Fibonacciho posloupnost nemá žádné prvky k zobrazení.");
     }
+    else
+    {
+        ulong[] fib = new ulong[amount];
 
-    Console.WriteLine();
-    Console.WriteLine($"Fibonacciho posloupnost (prvních {ammount} prvků)");
+        // Bezpečné nastavení prvních dvou prvků pouze pokud se do pole vejdou
+        if (amount >= 1)
+        {
+            fib[0] = 0;
+        }
+        if (amount >= 2)
+        {
+            fib[1] = 1;
+        }
+
+        // Výpočet zbývajících prvků
+        for (int i = 2; i < amount; i++)
+        {
+            fib[i] = fib[i - 1] + fib[i - 2];
+        }
+
+        // Výpis vypočítané Fibonacciho posloupnosti
+        Console.WriteLine($"Fibonacciho posloupnost (prvních {amount} prvků):");
+        for (int i = 0; i < amount; i++)
+        {
+            Console.Write($"{fib[i]}; ");
+        }
+        Console.WriteLine();
+    }
     
 
     // Dotaz směrem k uživateli na opakování
