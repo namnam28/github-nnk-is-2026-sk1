@@ -76,7 +76,7 @@ while (again.ToLower() == "a")
     Console.WriteLine("======================================");
 
 
-    int ammount = 0;
+    int ammount = max;
     ulong[] fib = new ulong[ammount];
 
 
@@ -91,8 +91,7 @@ while (again.ToLower() == "a")
 
     Console.WriteLine();
     Console.WriteLine($"Fibonacciho posloupnost (prvních {ammount} prvků)");
-
-    // TO-DO DODĚLAT
+    
 
     // Dotaz směrem k uživateli na opakování
     Console.WriteLine();
