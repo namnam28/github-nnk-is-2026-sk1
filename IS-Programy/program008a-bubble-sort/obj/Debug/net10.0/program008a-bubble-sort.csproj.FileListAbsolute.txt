@@ -1,0 +1,15 @@
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.exe
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.deps.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.runtimeconfig.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\bin\Debug\net10.0\program008a-bubble-sort.pdb
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfoInputs.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.AssemblyInfo.cs
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.csproj.CoreCompileInputs.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.sourcelink.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\refint\program008a-bubble-sort.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.pdb
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\program008a-bubble-sort.genruntimeconfig.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\program008a-bubble-sort\obj\Debug\net10.0\ref\program008a-bubble-sort.dll

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program00a-zakladni-program")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e431795bd062c65d089e65f256a4c4ef77da23ee")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+985d13433f9c48938d85b37bca93d6df92f6dd6f")]
 [assembly: System.Reflection.AssemblyProductAttribute("program00a-zakladni-program")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program00a-zakladni-program")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
