@@ -130,7 +130,64 @@ while(again.ToLower() == "a" )
     Console.WriteLine($"Počet výměn: {numberChange}");
     Console.WriteLine($"Čas potřebný na seřazení: {myStopwatch.Elapsed}");
     Console.WriteLine("=======================================================");
+    /*
+        int max = myRandNumbs[0];
+        int secMax = 0;
+        int posSecMax = 0;
 
+        for (int i = 1; i < n; i++)
+        {
+            // menší než max (druhé max)
+            if (myRandNumbs[i] < max)
+            {
+                secMax = myRandNumbs[i];
+                posSecMax = i;
+                break;
+            }
+        }
+
+
+        Console.WriteLine();
+        Console.WriteLine("======================================");
+        Console.WriteLine($"Maximum: {max}");
+        Console.WriteLine($"Druhé maximum: {secMax}");
+        Console.WriteLine($"Pozice druhého maxima: {posSecMax}");
+        Console.WriteLine("======================================");
+    */
+
+    int max = myRandNumbs[0];
+    int secMax = 0;
+
+    // 1. Najdeme hodnotu druhého maxima
+    for (int i = 1; i < n; i++)
+    {
+        if (myRandNumbs[i] < max)
+        {
+        secMax = myRandNumbs[i];
+        break;
+        }
+    }
+
+    // 2. Vypíšeme všechny pozice, kde se secMax nachází
+    Console.WriteLine();
+    Console.WriteLine("======================================");
+    Console.WriteLine($"Maximum: {max}");
+    Console.WriteLine($"Druhé maximum: {secMax}");
+    Console.Write("Pozice druhého maxima: ");
+
+    for (int i = 1; i < n; i++)
+    {
+        if (myRandNumbs[i] == secMax)
+        {
+            Console.Write($"{i}; ");
+        }
+        else if (myRandNumbs[i] < secMax)
+        {
+            break; // Pole je sestupně seřazené, menší čísla už nás nezajímají
+        }
+    }
+    Console.WriteLine();
+    Console.WriteLine("======================================");
 
 
     // Dotaz směrem k uživateli na opakování

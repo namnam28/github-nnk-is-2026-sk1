@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("program008b-kombinovaná-uloha")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21f76d24c4bf8648aa6bef38cf13653fed1719af")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7ce395692a6d3844646b51eebce9d60daebf5b68")]
 [assembly: System.Reflection.AssemblyProductAttribute("program008b-kombinovaná-uloha")]
 [assembly: System.Reflection.AssemblyTitleAttribute("program008b-kombinovaná-uloha")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
