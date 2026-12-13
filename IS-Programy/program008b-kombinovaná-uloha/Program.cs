@@ -189,6 +189,27 @@ while(again.ToLower() == "a" )
     Console.WriteLine();
     Console.WriteLine("======================================");
 
+    int width = max;
+    int height = secMax;
+
+// Vykreslení obrazce
+    for (int i = 0; i < height; i++)
+    {
+        for (int j = 0; j < width; j++)
+        {
+            // Horní 2 řady, dolní 2 řady, nebo levý a pravý okraj (1 sloupec)
+            if (i < 2 || i >= height - 2 || j == 0 || j == width - 1)
+            {
+                Console.Write("*");
+            }
+            else
+            {
+                Console.Write(" ");
+            }
+        }
+        Console.WriteLine();
+    }
+
 
     // Dotaz směrem k uživateli na opakování
     Console.WriteLine();
