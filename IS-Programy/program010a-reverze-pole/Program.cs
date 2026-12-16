@@ -52,7 +52,29 @@ while (again.ToLower() == "a")
         myRandNumbs[i] = myRandNumb.Next(lowerBound, upperBound);
         Console.Write($"{myRandNumbs[i]}; ");  
     }
-    
+
+
+    for (int i = 0; i < n / 2; i++)
+    {
+        int tmp = myRandNumbs[i];
+        myRandNumbs[i] = myRandNumbs[n - 1 - i];
+        myRandNumbs[n - 1 -i] = tmp;
+    }
+
+    Console.WriteLine();
+    Console.WriteLine();
+    Console.WriteLine("============================");
+    Console.WriteLine("Pole po reverzi:");
+    for (int i = 0; i < n; i++)
+    {
+        Console.Write($"{myRandNumbs[i]}; ");
+    }
+    Console.WriteLine();
+    Console.WriteLine("=============================");
+
+
+
+
 
 
     // Dotaz směrem k uživateli na opakování
