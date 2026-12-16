@@ -1,0 +1,15 @@
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net9.0\program011a-kombinovana-uloha.exe
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net9.0\program011a-kombinovana-uloha.deps.json
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net9.0\program011a-kombinovana-uloha.runtimeconfig.json
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net9.0\program011a-kombinovana-uloha.dll
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\bin\Debug\net9.0\program011a-kombinovana-uloha.pdb
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.GeneratedMSBuildEditorConfig.editorconfig
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.AssemblyInfoInputs.cache
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.AssemblyInfo.cs
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.csproj.CoreCompileInputs.cache
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.sourcelink.json
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.dll
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\refint\program011a-kombinovana-uloha.dll
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.pdb
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\program011a-kombinovana-uloha.genruntimeconfig.cache
+C:\aaa\github-nnk-is-2026-sk1\IS-Programy\program011a-kombinovana-uloha\obj\Debug\net9.0\ref\program011a-kombinovana-uloha.dll
