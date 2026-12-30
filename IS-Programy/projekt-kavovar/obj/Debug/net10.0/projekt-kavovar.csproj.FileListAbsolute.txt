@@ -1,0 +1,15 @@
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\bin\Debug\net10.0\projekt-kavovar.exe
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\bin\Debug\net10.0\projekt-kavovar.deps.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\bin\Debug\net10.0\projekt-kavovar.runtimeconfig.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\bin\Debug\net10.0\projekt-kavovar.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\bin\Debug\net10.0\projekt-kavovar.pdb
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.GeneratedMSBuildEditorConfig.editorconfig
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.AssemblyInfoInputs.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.AssemblyInfo.cs
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.csproj.CoreCompileInputs.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.sourcelink.json
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\refint\projekt-kavovar.dll
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.pdb
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\projekt-kavovar.genruntimeconfig.cache
+C:\programming\IS-2026\github-nnk-is-2026-sk1\IS-Programy\projekt-kavovar\obj\Debug\net10.0\ref\projekt-kavovar.dll
